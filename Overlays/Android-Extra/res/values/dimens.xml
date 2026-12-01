@@ -68,7 +68,7 @@
     <!--    <dimen name="rounded_corner_radius_adjustment">0.0px</dimen>-->
     <!--    <dimen name="rounded_corner_radius_adjustment_top">0.0px</dimen>-->
     <!--    <dimen name="rounded_corner_radius_adjustment_bottom">0.0px</dimen>-->
-    <!--    <dimen name="rounded_corner_radius">20.0px</dimen>-->
-    <!--    <dimen name="rounded_corner_radius_top">20.0px</dimen>-->
-    <!--    <dimen name="rounded_corner_radius_bottom">20.0px</dimen>-->
+    <!--    <dimen name="rounded_corner_radius">16.0px</dimen>-->
+    <!--    <dimen name="rounded_corner_radius_top">16.0px</dimen>-->
+    <!--    <dimen name="rounded_corner_radius_bottom">16.0px</dimen>-->
 </resources>
