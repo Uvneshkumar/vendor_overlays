@@ -78,6 +78,15 @@
     <!--    <dimen name="status_bar_padding_start">22dp</dimen>-->
     <!--    <dimen name="lock_icon_margin_bottom">166dp</dimen>-->
 
+    <!--    S23 Ultra-->
+    <!--    <dimen name="qs_header_row_min_height">120px</dimen>-->
+    <!--    <dimen name="config_rounded_mask_size">0px</dimen>-->
+    <!--    <dimen name="config_rounded_mask_size_top">0px</dimen>-->
+    <!--    <dimen name="config_rounded_mask_size_bottom">0px</dimen>-->
+    <!--    <dimen name="physical_power_button_center_screen_location_y">1220.0px</dimen>-->
+    <!--    <dimen name="status_bar_padding_start">8dp</dimen>-->
+    <!--    <dimen name="status_bar_padding_end">3dp</dimen>-->
+
     <!--    Signature-->
     <!--    <dimen name="qs_header_row_min_height">152px</dimen>-->
     <!--    <dimen name="config_rounded_mask_size">110px</dimen>-->
@@ -106,12 +115,12 @@
     <!--    <dimen name="physical_power_button_center_screen_location_y">1100px</dimen>-->
     <!--    <dimen name="status_bar_padding_start">22dp</dimen>-->
 
-    <!--    Xiaomi 14-->
+    <!--    Xiaomi 15-->
     <!--    <dimen name="qs_header_row_min_height">147px</dimen>-->
     <!--    <dimen name="config_rounded_mask_size">130px</dimen>-->
-    <!--    <dimen name="config_rounded_mask_size_top">130px</dimen>-->
-    <!--    <dimen name="config_rounded_mask_size_bottom">130px</dimen>-->
-    <!--    <dimen name="physical_power_button_center_screen_location_y">1170px</dimen>-->
+    <!--    <dimen name="config_rounded_mask_size_top">@dimen/config_rounded_mask_size</dimen>-->
+    <!--    <dimen name="config_rounded_mask_size_bottom">@dimen/config_rounded_mask_size</dimen>-->
+    <!--    <dimen name="physical_power_button_center_screen_location_y">1162px</dimen>-->
     <!--    <dimen name="status_bar_padding_start">22dp</dimen>-->
 
     <!--    S20-->
@@ -137,6 +146,16 @@
     <!--    <dimen name="keyguard_indication_margin_bottom">40dp</dimen>-->
     <!--    <dimen name="status_bar_padding_start">8dp</dimen>-->
     <!--    <dimen name="status_bar_padding_end">3dp</dimen>-->
+
+    <!--    Xperia 5 IV Android 14 Stock ROM-->
+    <!--    <dimen name="physical_power_button_center_screen_location_y">1200px</dimen>-->
+    <!--    <dimen name="physical_fingerprint_sensor_center_screen_location_y">1200px</dimen>-->
+    <!--    <dimen name="qs_header_row_min_height">100px</dimen>-->
+    <!--    <dimen name="keyguard_indication_margin_bottom">40dp</dimen>-->
+    <!--    <dimen name="status_bar_padding_start">14dp</dimen>-->
+    <!--    <dimen name="status_bar_padding_end">16dp</dimen>-->
+    <!--    <dimen name="ongoing_appops_dot_min_padding">20dp</dimen>-->
+    <!--    <dimen name="rounded_corner_content_padding">20dp</dimen>-->
 
     <!--    Lemonade-->
     <!--    <dimen name="qs_header_row_min_height">138px</dimen>-->
