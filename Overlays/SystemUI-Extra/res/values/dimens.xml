@@ -94,6 +94,8 @@
     <!--    <dimen name="config_rounded_mask_size_bottom">176px</dimen>-->
     <!--    <dimen name="physical_power_button_center_screen_location_y">1040px</dimen>-->
     <!--    <dimen name="status_bar_padding_start">22dp</dimen>-->
+    <!--    ColorOS ignores status_bar_padding_start. This sets both sides (stock 19dp, landscape 29dp in values-land)-->
+    <!--    <dimen name="oplus_status_bar_rounded_corner_distance_normal">30dp</dimen>-->
     <!--    <dimen name="lock_icon_margin_bottom">166dp</dimen>-->
 
     <!--    Edge 70-->
